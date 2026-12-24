@@ -1,0 +1,111 @@
+/* Before the script runs, and if it never does, this is a plain centred list. */
+div.jbs3d {
+	width: 100%;
+	max-width: var(--jbs3d-size, 400px);
+	margin: 0 auto;
+	color: var(--jbs3d-color, inherit);
+	font-size: var(--jbs3d-text, inherit);
+}
+
+.jbs3d ul.jbs3d__list {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 8px 14px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.jbs3d li.jbs3d__item {
+	margin: 0;
+	white-space: nowrap;
+	font-weight: 600;
+}
+
+.jbs3d__item > a,
+.jbs3d__item > span {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	color: inherit;
+	text-decoration: none;
+	padding: 4px 6px;
+}
+
+.jbs3d__item > a:hover,
+.jbs3d__item > a:focus-visible {
+	text-decoration: underline;
+}
+
+.jbs3d__item--letter > a,
+.jbs3d__item--letter > span {
+	width: 44px;
+	height: 44px;
+	padding: 0;
+	border-radius: 50%;
+	background: var(--jbs3d-tint);
+	color: #fff;
+}
+
+/* Height is fixed and width follows the picture, so wide logos stay readable. */
+.jbs3d .jbs3d__item img {
+	width: auto;
+	height: 48px;
+	max-width: 110px;
+	object-fit: contain;
+}
+
+.jbs3d--logobg .jbs3d__item img {
+	background: #fff;
+	padding: 4px;
+	border-radius: 8px;
+}
+
+.jbs3d--boxed {
+	background: var(--jbs3d-bg);
+	border-radius: 12px;
+	padding: 12px;
+	box-sizing: border-box;
+}
+
+.jbs3d__icon {
+	display: inline-flex;
+	font-size: 34px;
+	color: var(--jbs3d-tint);
+}
+
+.jbs3d__icon svg {
+	width: 1em;
+	height: 1em;
+	fill: currentColor;
+}
+
+.jbs3d__sr {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip: rect(0 0 0 0);
+}
+
+/* Sphere mode */
+.jbs3d.is-ready ul.jbs3d__list {
+	display: block;
+	position: relative;
+	aspect-ratio: 1 / 1;
+	cursor: grab;
+	touch-action: pan-y; /* Vertical swipes still scroll the page. */
+	user-select: none;
+}
+
+.jbs3d.is-ready li.jbs3d__item {
+	position: absolute;
+	left: 50%;
+	top: 50%;
+}
+
+.jbs3d.is-ready li.jbs3d__item:focus-within {
+	opacity: 1 !important;
+	z-index: 200 !important;
+}
