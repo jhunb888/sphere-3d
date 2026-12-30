@@ -2,6 +2,8 @@
 
 A WordPress plugin that shows words, letters, images or icons on a rotating 3D sphere. By [Jhun Barredo](https://jhunb.com).
 
+**[Live demo, download and setup guide](https://jhunb.com/plugins/sphere-3d/)**
+
 - Real 3D: items are spread over a sphere, and nearer ones look bigger and clearer.
 - Drag or swipe to turn it. It pauses on hover and keyboard focus.
 - Links are ordinary HTML, so search engines and screen readers can read them.
